@@ -1,0 +1,120 @@
+{
+  "favoritesOffers": [
+    {
+      "id": 1,
+      "userId": 2,
+      "offerId": 101,
+      "title": "Développeur Angular",
+      "company": "Entreprise A",
+      "location": "Casablanca"
+    }
+  ],
+  "candidature": [
+    {
+      "id": 1,
+      "userId": 2,
+      "offerId": "101",
+      "apiSource": "adzuna",
+      "title": "Développeur Angular",
+      "company": "Entreprise A",
+      "location": "Casablanca",
+      "url": "https://...",
+      "status": "en_attente",
+      "notes": "Candidature envoyée le 10/02/2025. Relancer dans 2 semaines.",
+      "dateAdded": "2026-02-10T10:30:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "Nom": "Doe",
+      "Prénom": "John",
+      "Email": "wassimoucouc@outlook.com",
+      "password": "password123"
+    },
+    {
+      "Nom": "lopo",
+      "Prénom": "bordo",
+      "Email": "wassimoucouc1@outlook.com",
+      "password": "password1235",
+      "id": 2
+    },
+    {
+      "firstName": "wassim",
+      "lastName": "oucouc",
+      "email": "wassimuc22@gmail.com",
+      "password": "wassim12345",
+      "confirmPassword": "wassim12345",
+      "acceptTerms": true,
+      "id": 3
+    },
+    {
+      "firstName": "Calderon",
+      "lastName": "Vega",
+      "email": "zunex@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "confirmPassword": "Pa$$w0rd!",
+      "acceptTerms": true,
+      "id": 4
+    },
+    {
+      "firstName": "Beard",
+      "lastName": "Mcgee",
+      "email": "lame@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "confirmPassword": "Pa$$w0rd!",
+      "acceptTerms": true,
+      "id": 5
+    },
+    {
+      "firstName": "Mayer",
+      "lastName": "Daniel",
+      "email": "kanawudoqi@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "confirmPassword": "Pa$$w0rd!",
+      "acceptTerms": true,
+      "id": 6
+    },
+    {
+      "firstName": "Diaz",
+      "lastName": "Gamble",
+      "email": "mygyxebor@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "confirmPassword": "Pa$$w0rd!",
+      "acceptTerms": true,
+      "id": 7
+    },
+    {
+      "firstName": "Baxter",
+      "lastName": "Cardenas",
+      "email": "rigucovoz@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "confirmPassword": "Pa$$w0rd!",
+      "acceptTerms": true,
+      "id": 8
+    },
+    {
+      "firstName": "Bryan",
+      "lastName": "Hess",
+      "email": "kexewuk@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "confirmPassword": "Pa$$w0rd!",
+      "acceptTerms": true,
+      "id": 9
+    },
+    {
+      "Nom": "Wood",
+      "Prenom": "Hester",
+      "Email": "hiwu@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "id": 10
+    },
+    {
+      "Nom": "Logan",
+      "Prenom": "Howell",
+      "Email": "migijiligi@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "id": 11
+    }
+  ]
+}
